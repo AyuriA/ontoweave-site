@@ -1,0 +1,47 @@
+/* Same palette as the app's privacy policy, so both read as one product. */
+:root {
+  --text: #1c2127;
+  --muted: #5f6b7c;
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --border: #dce0e5;
+  --accent: #2d72d2;
+  --accent-dark: #215db0;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+.wrap { max-width: 64rem; margin: 0 auto; padding: 0 1.25rem; }
+
+a { color: var(--accent); }
+
+.top { background: var(--surface); border-bottom: 1px solid var(--border); }
+.top-row { display: flex; align-items: center; justify-content: space-between; height: 4rem; }
+.brand { display: flex; align-items: center; gap: .6rem; color: var(--text); text-decoration: none; font-weight: 700; font-size: 1.15rem; }
+
+.btn { display: inline-block; padding: .6rem 1.2rem; border-radius: 6px; font-weight: 600; text-decoration: none; }
+.btn-primary { background: var(--accent); color: #fff; }
+.btn-primary:hover { background: var(--accent-dark); }
+.btn-ghost { border: 1px solid var(--border); color: var(--text); }
+.btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+
+.hero { padding: 5rem 0 4rem; }
+.hero h1 { font-size: clamp(1.9rem, 4.5vw, 2.9rem); line-height: 1.2; margin: 0 0 1rem; max-width: 40rem; }
+.lead { font-size: 1.15rem; color: var(--muted); max-width: 38rem; margin: 0 0 2rem; }
+
+.features { padding: 0 0 5rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1.25rem; }
+.grid article { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 1.5rem; }
+.grid h2 { font-size: 1.1rem; margin: 0 0 .5rem; }
+.grid p { margin: 0; color: var(--muted); }
+
+.bottom { border-top: 1px solid var(--border); background: var(--surface); }
+.bottom-row { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; padding-top: 1.5rem; padding-bottom: 1.5rem; color: var(--muted); font-size: .95rem; }
+.bottom nav { display: flex; gap: 1.25rem; }
